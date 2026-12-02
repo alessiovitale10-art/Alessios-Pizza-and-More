@@ -111,7 +111,7 @@
 }
 </script>
 <link rel="icon" href="../assets/img/logo.png">
-<link rel="preload" as="image" href="../assets/media/pizza-hero.jpg" imagesrcset="../assets/media/pizza-hero-400.webp 400w, ../assets/media/pizza-hero-640.webp 640w, ../assets/media/pizza-hero-800.webp 800w, ../assets/media/pizza-hero-1200.webp 1200w, ../assets/media/pizza-hero-1600.webp 1600w, ../assets/media/pizza-hero-2000.webp 2000w" imagesizes="(min-width: 1300px) 100vw, 1300px" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" imagesrcset="../assets/media/pizza-hero-800.avif 800w, ../assets/media/pizza-hero-1280.avif 1280w, ../assets/media/pizza-hero-1600.avif 1600w, ../assets/media/pizza-hero-2000.avif 2000w, ../assets/media/pizza-hero-2560.avif 2560w, ../assets/media/pizza-hero-3200.avif 3200w, ../assets/media/pizza-hero-3840.avif 3840w" imagesizes="(max-aspect-ratio: 3/2) 132vh, 100vw" fetchpriority="high">
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/Fraunces-39ce2001.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="../assets/fonts/InstrumentSans-046090ca.woff2" crossorigin>
 <link rel="stylesheet" href="../assets/css/fonts2.css?v=202611181654">
@@ -162,7 +162,11 @@
 
 <main id="inhalt">
   <section class="opener" id="top">
-    <img class="opener-bild" src="../assets/media/pizza-hero.jpg" srcset="../assets/media/pizza-hero-400.webp 400w, ../assets/media/pizza-hero-640.webp 640w, ../assets/media/pizza-hero-800.webp 800w, ../assets/media/pizza-hero-1200.webp 1200w, ../assets/media/pizza-hero-1600.webp 1600w, ../assets/media/pizza-hero-2000.webp 2000w" sizes="(min-width: 1300px) 100vw, 1300px" width="2000" height="1333" alt="Freshly baked Pizza Napoletana at our station" fetchpriority="high">
+    <picture>
+      <source type="image/avif" srcset="../assets/media/pizza-hero-800.avif 800w, ../assets/media/pizza-hero-1280.avif 1280w, ../assets/media/pizza-hero-1600.avif 1600w, ../assets/media/pizza-hero-2000.avif 2000w, ../assets/media/pizza-hero-2560.avif 2560w, ../assets/media/pizza-hero-3200.avif 3200w, ../assets/media/pizza-hero-3840.avif 3840w" sizes="(max-aspect-ratio: 3/2) 132vh, 100vw">
+      <source type="image/webp" srcset="../assets/media/pizza-hero-800.webp 800w, ../assets/media/pizza-hero-1280.webp 1280w, ../assets/media/pizza-hero-1600.webp 1600w, ../assets/media/pizza-hero-2000.webp 2000w, ../assets/media/pizza-hero-2560.webp 2560w, ../assets/media/pizza-hero-3200.webp 3200w, ../assets/media/pizza-hero-3840.webp 3840w" sizes="(max-aspect-ratio: 3/2) 132vh, 100vw">
+      <img class="opener-bild" src="../assets/media/pizza-hero.jpg" width="3840" height="2560" alt="Freshly baked Pizza Napoletana at our station" fetchpriority="high">
+    </picture>
     <div class="opener-schleier"></div>
     <div class="opener-in">
       <div class="opener-text">
